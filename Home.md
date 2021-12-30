@@ -41,6 +41,11 @@ This is our agile project , our group is (no.4)
 |Sum|||cost totally $5700|
 
 
+## risk_register
+[risk_register](https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2FJohn-02-er%2Fssss%2Fmain%2Frisk_register(1).docx&wdOrigin=BROWSELINK)
+
+
+
 
 ## Meeting reports
 [Iteration](https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2FJohn-02-er%2Fe-shopping%2Fmain%2FGroup%2520Meeting%2520Report%2520Iteration%25203(1).docx&wdOrigin=BROWSELINK)
