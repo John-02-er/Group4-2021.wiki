@@ -1,0 +1,51 @@
+Welcome to the Group4-2021 wiki!
+
+# Introduction
+This is our agile project , our group is (no.4)
+* Jim
+* Robby
+* Jerry
+* Sic
+
+## Stackeholder register
+|stakeholder name|title|Rdc|power|interest|Requirement|communication|
+|----------|----------|-------------|-------------|-----------|------------|-------------|
+|Robby|programmer|sponsor|H|H|travel|telephone|
+|Sic|safety officer|researcher|L|H|achieve plan|email|
+|Jim|website investigator|worker|L|L|add salary|wechat|
+|Jerry|risk management|inspector|H|L|improve skills|QQ|
+
+
+## Persona
+| persona photo|goals and motimations|challenges and obstacles|
+|--|--|--|
+|![](http://mms2.baidu.com/it/u=1314537781,579197709&fm=253&app=138&f=JPEG&fmt=auto&q=75?w=464&h=644)|improve and upgrade equipment|technique and cor talent|
+|good reputation and sake|
+|quotation:|electronl,products,microphone||
+|name:|Peter||
+|age:|35||
+|gendaer:|male||
+|frustrations:|face the challenge of creating a bread-now||
+|sources of infor mation:|books||
+|location:|cheng du||
+|occupation:|product manager for a mid-silzed company||
+|job title:|product manger||
+|highest level of education:|master||
+|||annual income 20 thousand dollars|
+
+
+## Resource list
+|Deliverable|resource,name|amount of resource required|cost|
+|-|-|-|-|
+|Tasks;Description(for the soke of improving and developing software)|innovative project for agile techniques|two laptops lots of monen manpower resource|the cost of mandower:one safety officer $1000 and one inspector $1700;two core technique;members;$3000;|
+|Sum|||cost totally $5700|
+
+
+
+## Meeting reports
+
+
+
+## Gantt chart
+[Gant chart](https://we.tl/t-EmTzHKtTLm)
+
