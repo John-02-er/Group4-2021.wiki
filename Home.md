@@ -42,7 +42,7 @@ This is our agile project , our group is (no.4)
 
 
 ## risk_register
-[risk_register](https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2FJohn-02-er%2Fssss%2Fmain%2Frisk_register(1).docx&wdOrigin=BROWSELINK)
+[risk_register](https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2FJohn-02-er%2F-%2Fmain%2Frisk_register-Group4.docx&wdOrigin=BROWSELINK)
 
 
 
