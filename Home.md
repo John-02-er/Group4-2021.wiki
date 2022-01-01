@@ -65,10 +65,55 @@ This is our agile project , our group is (no.4)
 
 
 ## Resource list
-|Deliverable|resource,name|amount of resource required|cost|
-|-|-|-|-|
-|Tasks;Description(for the soke of improving and developing software)|innovative project for agile techniques|two laptops lots of monen manpower resource|the cost of mandower:one safety officer $1000 and one inspector $1700;two core technique;members;$3000;|
-|Sum|||cost totally $5700|
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN"
+	"http://www.w3.org/TR/1998/REC-html40-19980424/loose.dtd">
+<html>
+<head><meta http-equiv="content-type" content="text/html; charset=UTF-8"><meta name="generator" content="ABBYY FineReader 15"><meta name="author" content="Noor Alani">
+<style type="text/css">
+ table.main {}
+ tr.row {}
+ td.cell {}
+ div.block {}
+ div.paragraph {}
+ .font0 { font:11pt Calibri, sans-serif; }
+ .font1 { font:12pt Calibri, sans-serif; }
+
+</style>
+</head>
+<body>
+<p><span class="font0" style="font-weight:bold;">Note: please make sure you fill all information related to your project below and convert everything to readme.md (GitHub)</span></p>
+<p><span class="font1">Table 1: Resource needs for our project</span></p>
+<table border="1">
+<tr><td colspan="2">
+<p><span class="font1" style="font-weight:bold;">Deliverable</span></p></td><td rowspan="2">
+<p><span class="font1">Resource name</span></p></td><td rowspan="2">
+<p><span class="font1">Amount of resource required in (hours) or (number of items)</span></p></td><td rowspan="2">
+<p><span class="font1">Cost</span></p></td></tr>
+<tr><td>
+<p><span class="font1">Tasks</span></p></td><td>
+<p><span class="font1">Description</span></p></td></tr>
+<tr><td>
+<p><span class="font1">1.0</span></p></td><td>
+<p><span class="font1">Description(for the soke of improving and developing software)</span></p></td><td>
+<p><span class="font1">innovative project for agile techniques</span></p></td><td>
+<p><span class="font1">4 hours</span></p></td><td>
+<p><span class="font1">$1000</span></p></td></tr>
+<tr><td>
+<p><span class="font1">3.1</span></p></td><td>
+<p><span class="font1">Design a website</span></p></td><td>
+<p><span class="font1">Laptop</span></p></td><td>
+<p><span class="font1">2 laptops</span></p></td><td>
+<p><span class="font1">$3000</span></p></td></tr>
+<tr><td style="vertical-align:middle;">
+<p><span class="font1"></span></p></td><td style="vertical-align:middle;">
+<p><span class="font1"></span></p></td><td></td><td></td><td></td></tr>
+<tr><td>
+<p><span class="font1" style="font-weight:bold;">Total</span></p></td><td></td><td></td><td></td><td>
+<p><span class="font1" style="font-weight:bold;">$5700NZ</span></p></td></tr>
+</table>
+<p><span class="font0"> </span><span class="font0" style="font-style:italic;"></span><span class="font0"> </span></p>
+</body>
+</html>
 
 
 
