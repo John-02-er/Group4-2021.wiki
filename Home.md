@@ -69,19 +69,8 @@ This is our agile project , our group is (no.4)
 	"http://www.w3.org/TR/1998/REC-html40-19980424/loose.dtd">
 <html>
 <head><meta http-equiv="content-type" content="text/html; charset=UTF-8"><meta name="generator" content="ABBYY FineReader 15"><meta name="author" content="Noor Alani">
-<style type="text/css">
- table.main {}
- tr.row {}
- td.cell {}
- div.block {}
- div.paragraph {}
- .font0 { font:11pt Calibri, sans-serif; }
- .font1 { font:12pt Calibri, sans-serif; }
 
-</style>
-</head>
-<body>
-<p><span class="font0" style="font-weight:bold;">Note: please make sure you fill all information related to your project below and convert everything to readme.md (GitHub)</span></p>
+<p><span class="font0" style="font-weight:bold;"></span></p>
 <p><span class="font1">Table 1: Resource needs for our project</span></p>
 <table border="1">
 <tr><td colspan="2">
