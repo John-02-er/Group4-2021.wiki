@@ -70,6 +70,10 @@ This is our agile project , our group is (no.4)
 <html>
 <head><meta http-equiv="content-type" content="text/html; charset=UTF-8"><meta name="generator" content="ABBYY FineReader 15"><meta name="author" content="Noor Alani">
 
+
+
+</head>
+<body>
 <p><span class="font0" style="font-weight:bold;"></span></p>
 <p><span class="font1">Table 1: Resource needs for our project</span></p>
 <table border="1">
@@ -89,22 +93,18 @@ This is our agile project , our group is (no.4)
 <p><span class="font1">$1000</span></p></td></tr>
 <tr><td>
 <p><span class="font1">3.1</span></p></td><td>
-<p><span class="font1">Design a website</span></p></td><td>
-<p><span class="font1">Laptop</span></p></td><td>
-<p><span class="font1">2 laptops</span></p></td><td>
+<p><span class="font1">for the sake of money</span></p></td><td>
+<p><span class="font1">website creation rechnique</span></p></td><td>
+<p><span class="font1">three laptops network instudtor website manager</span></p></td><td>
 <p><span class="font1">$3000</span></p></td></tr>
 <tr><td style="vertical-align:middle;">
-<p><span class="font1"></span></p></td><td style="vertical-align:middle;">
-<p><span class="font1"></span></p></td><td></td><td></td><td></td></tr>
-<tr><td>
-<p><span class="font1" style="font-weight:bold;">Total</span></p></td><td></td><td></td><td></td><td>
-<p><span class="font1" style="font-weight:bold;">$5700NZ</span></p></td></tr>
+<p><span class="font1">Total</span></p></td><td style="vertical-align:middle;">
+<p><span class="font1"></span></p></td><td></td><td></td><td>$5700NZ</td></tr>
+
 </table>
 <p><span class="font0"> </span><span class="font0" style="font-style:italic;"></span><span class="font0"> </span></p>
 </body>
 </html>
-
-
 
 ## risk_register
 [risk_register](https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2FJohn-02-er%2F-%2Fmain%2Frisk_register%2520-Group4.docx&wdOrigin=BROWSELINK)
