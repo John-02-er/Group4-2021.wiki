@@ -109,7 +109,113 @@ This is our agile project , our group is (no.4)
 ## risk_register
 [risk_register](https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2FJohn-02-er%2F-%2Fmain%2Frisk_register%2520-Group4.docx&wdOrigin=BROWSELINK)
 
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN"
+	"http://www.w3.org/TR/1998/REC-html40-19980424/loose.dtd">
+<html>
+<head><meta http-equiv="content-type" content="text/html; charset=UTF-8"><meta name="generator" content="ABBYY FineReader 15"><meta name="author" content="Noor Alani">
 
+
+
+</head>
+<body>
+<table border="1">
+<tr><td>
+<p><span class="font0" style="font-weight:bold;">ID</span></p></td><td>
+<p><span class="font0" style="font-weight:bold;">Date raised</span></p></td><td>
+<p><span class="font0" style="font-weight:bold;">Risk description</span></p></td><td>
+<p><span class="font0" style="font-weight:bold;">Likelihood of the risk occurring</span></p></td><td>
+<p><span class="font0" style="font-weight:bold;">Impact if the risk occurs</span></p></td><td>
+<p><span class="font0" style="font-weight:bold;">Severity</span></p>
+<p><span class="font0" style="font-style:italic;">Rating based on impact &amp;&nbsp;likelihood.</span></p></td><td>
+<p><span class="font0" style="font-weight:bold;">Owner</span></p>
+<p><span class="font0" style="font-style:italic;">Person who will</span></p>
+<p><span class="font0" style="font-style:italic;">manage</span></p>
+<p><span class="font0" style="font-style:italic;">the risk.</span></p></td><td>
+<p><span class="font0" style="font-weight:bold;">Mitigating action</span></p>
+<p><span class="font0" style="font-style:italic;">Actions to mitigate the risk e.g. reduce the likelihood.</span></p></td><td>
+<p><span class="font0" style="font-weight:bold;">Status</span></p></td><td>
+<p><span class="font0" style="font-weight:bold;">Useful resources</span></p></td></tr>
+<tr><td>
+<p><span class="font0">1</span></p></td><td>
+<p><span class="font0">[03-06</span></p>
+<p><span class="font0">2021]</span></p></td><td>
+<p><span class="font0">Project purpose and need is not well-defined.</span></p></td><td>
+<p><span class="font0">Medium</span></p></td><td>
+<p><span class="font0">High</span></p></td><td>
+<p><span class="font0">High</span></p></td><td>
+<p><span class="font0">Project Sponsor</span></p></td><td style="vertical-align:middle;">
+<p><span class="font0">Complete a business case if not already provided and ensure purpose is well defined on Project Charter and PID.</span></p></td><td>
+<p><span class="font0">Open</span></p></td><td>
+<p><a href="https://www.stakeholdermap.com/project-templates/business-case-template.html"><span class="font0" style="font-weight:bold;text-decoration:underline;">https://www.stakeholdermap.com/project-</span></a></p>
+<p><a href="https://www.stakeholdermap.com/project-templates/business-case-template.html"><span class="font0" style="font-weight:bold;">templates/business-case-template.html</span></a></p></td></tr>
+<tr><td>
+<p><span class="font0" style="font-style:italic;">2</span></p></td><td>
+<p><span class="font0">[12-13</span></p>
+<p><span class="font0">2021]</span></p></td><td>
+<p><span class="font0">imput costs may haven't feedback</span></p></td><td>
+<p><span class="font0">Medium</span></p></td><td>
+<p><span class="font0">Loss money</span></p></td><td>
+<p><span class="font0">High</span></p></td><td>
+<p><span class="font0">Robby</span></p></td><td>
+<p><span class="font0">Ensure every details of progress is true</span></p></td><td></td><td></td></tr>
+</table>
+<table border="1">
+<tr><td>
+<p><span class="font0">3</span></p></td><td>
+<p><span class="font0">[12-14</span></p>
+<p><span class="font0">2021]</span></p></td><td>
+<p><span class="font0">New techmique may fail</span></p></td><td>
+<p><span class="font0">Low</span></p></td><td>
+<p><span class="font0">Loss money</span></p></td><td>
+<p><span class="font0">High</span></p></td><td>
+<p><span class="font0">Jim</span></p></td><td>
+<p><span class="font0">Ensure every details of progress is true</span></p></td><td></td><td></td></tr>
+<tr><td>
+<p><span class="font0">4</span></p></td><td>
+<p><span class="font0">[12-15</span></p>
+<p><span class="font0">2021]</span></p></td><td>
+<p><span class="font0">Can’t be liked by customers</span></p></td><td>
+<p><span class="font0">Low</span></p></td><td>
+<p><span class="font0">Forced to transition</span></p></td><td>
+<p><span class="font0">Medium</span></p></td><td>
+<p><span class="font0">Sic</span></p></td><td>
+<p><span class="font0">Investigate market</span></p></td><td></td><td></td></tr>
+<tr><td>
+<p><span class="font0">5</span></p></td><td>
+<p><span class="font0">[12-20-2021]</span></p></td><td>
+<p><span class="font0">Pollute environment</span></p></td><td>
+<p><span class="font0">High</span></p></td><td>
+<p><span class="font0">Punished by goverment</span></p></td><td>
+<p><span class="font0">High</span></p></td><td>
+<p><span class="font0">Jerry</span></p></td><td>
+<p><span class="font0">Process industry junk</span></p></td><td></td><td></td></tr>
+<tr><td>
+<p><span class="font0">6</span></p></td><td>
+<p><span class="font0">[12-22-2021]</span></p></td><td>
+<p><span class="font0">Other competitors</span></p></td><td>
+<p><span class="font0">High</span></p></td><td>
+<p><span class="font0">Hard to sale</span></p></td><td>
+<p><span class="font0">High</span></p></td><td>
+<p><span class="font0">Sic</span></p></td><td>
+<p><span class="font0">Propaganda in place</span></p></td><td></td><td></td></tr>
+</table>
+<table border="1">
+<tr><td>
+<p><span class="font0">7</span></p></td><td>
+<p><span class="font0">[12-30</span></p>
+<p><span class="font0">2021]</span></p></td><td>
+<p><span class="font0">Insufficiene resources</span></p></td><td>
+<p><span class="font0">Low</span></p></td><td>
+<p><span class="font0">Slow progress</span></p></td><td>
+<p><span class="font0">Low</span></p></td><td>
+<p><span class="font0">Jim</span></p></td><td>
+<p><span class="font0">Try best to precpare for</span></p></td><td></td><td></td></tr>
+</table>
+<p><span class="font0" style="font-weight:bold;">Note: please make sure you fill all information related to your project below and convert everything to Wiki page (GitHub)</span></p>
+<p><span class="font0">Table 1: Risk register Sample</span></p>
+<p><span class="font0">Reference: Excelonist (n.d.) </span><span class="font0" style="font-style:italic;">PM template.</span><span class="font0"> htttp://www.Excelonist.com.</span></p>
+</body>
+</html>
 
 
 ## Meeting reports
