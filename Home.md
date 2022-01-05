@@ -228,4 +228,4 @@ This is our agile project , our group is (no.4)
 
 
 ## User Acceptance Tests
-![User Acceptance Tests](https://github.com/John-02-er/e-shopping/blob/main/User%20Acceptance%20Tests(Group4).png?raw=true)
+![User Acceptance Tests](https://wx2.sinaimg.cn/mw2000/006K7I8Tly1gy2viaaktbj310d0aek1b.jpg)
